@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Northeastern Plateau – Food, Travel & Culture of Northeast India</title>
+<meta name="description" content="Your ultimate guide to Northeast India – food blogs, travel diaries, culture stories and tourism guides for the 8 sister states.">
+<meta property="og:title" content="Northeastern Plateau">
+<meta property="og:description" content="Food, Travel & Culture of Northeast India">
+<meta name="theme-color" content="#1a5c3a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#1a5c3a;--green-light:#2d8a57;--green-pale:#e8f5ef;
+  --amber:#c4732a;--amber-light:#e8953b;--amber-pale:#fef3e8;
+  --cream:#faf7f2;--white:#ffffff;
+  --dark:#1a1a1a;--muted:#6b7280;--border:#e5e0d8;
+  --red:#c0392b;--blue:#2563eb;
+  --shadow:0 4px 24px rgba(0,0,0,0.08);
+  --radius:12px;
+  --font-head:'Playfair Display',serif;
+  --font-body:'DM Sans',sans-serif;
+  --font-serif:'Lora',serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--cream);color:var(--dark);line-height:1.6}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+button{cursor:pointer;font-family:var(--font-body)}
+
+/* ===== HEADER ===== */
+.site-header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,0.05)}
+.header-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-mark{width:40px;height:40px;background:var(--green);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-head);font-size:18px;font-weight:700}
+.logo-text{font-family:var(--font-head);font-size:20px;font-weight:700;color:var(--green)}
+.logo-text span{color:var(--amber);font-style:italic}
+nav{display:flex;align-items:center;gap:4px}
+nav a{padding:6px 14px;border-radius:8px;font-size:14px;font-weight:500;color:var(--muted);transition:all .2s}
+nav a:hover,nav a.active{background:var(--green-pale);color:var(--green)}
+.header-actions{display:flex;align-items:center;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:8px 18px;border-radius:8px;font-size:14px;font-weight:500;border:none;transition:all .2s}
+.btn-primary{background:var(--green);color:#fff}.btn-primary:hover{background:var(--green-light)}
+.btn-outline{background:transparent;color:var(--green);border:1.5px solid var(--green)}.btn-outline:hover{background:var(--green-pale)}
+.btn-amber{background:var(--amber);color:#fff}.btn-amber:hover{background:var(--amber-light)}
+.btn-sm{padding:6px 12px;font-size:13px}
+.btn-danger{background:var(--red);color:#fff}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;padding:4px}
+.hamburger span{width:24px;height:2px;background:var(--dark);border-radius:2px;transition:.3s}
+
+/* ===== HERO ===== */
+.hero{background:linear-gradient(135deg,#0d3d27 0%,#1a5c3a 40%,#2d7a50 70%,#c4732a 100%);padding:80px 24px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Ccircle cx='30' cy='30' r='20'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.hero-content{position:relative;max-width:800px;margin:0 auto}
+.hero-tag{display:inline-block;background:rgba(255,255,255,0.15);color:#fff;padding:5px 16px;border-radius:20px;font-size:13px;letter-spacing:.5px;margin-bottom:20px;border:1px solid rgba(255,255,255,0.2)}
+.hero h1{font-family:var(--font-head);font-size:clamp(2.2rem,5vw,3.8rem);color:#fff;line-height:1.15;margin-bottom:16px}
+.hero h1 em{color:#ffd97d;font-style:italic}
+.hero p{color:rgba(255,255,255,0.85);font-size:1.1rem;max-width:580px;margin:0 auto 32px;font-family:var(--font-serif)}
+.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero-btns .btn{padding:12px 28px;font-size:15px}
+.hero-stats{display:flex;gap:40px;justify-content:center;margin-top:48px;flex-wrap:wrap}
+.hero-stat{text-align:center;color:rgba(255,255,255,0.9)}
+.hero-stat strong{display:block;font-size:1.8rem;font-family:var(--font-head);color:#fff}
+.hero-stat span{font-size:13px;opacity:.7}
+
+/* ===== CATEGORIES BAR ===== */
+.cat-bar{background:var(--white);border-bottom:1px solid var(--border);overflow-x:auto;scrollbar-width:none}
+.cat-bar::-webkit-scrollbar{display:none}
+.cat-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;gap:4px;min-width:max-content}
+.cat-btn{padding:14px 20px;font-size:13px;font-weight:500;color:var(--muted);background:none;border:none;border-bottom:2px solid transparent;white-space:nowrap;transition:.2s}
+.cat-btn:hover,.cat-btn.active{color:var(--green);border-bottom-color:var(--green)}
+.cat-btn .cat-icon{margin-right:6px}
+
+/* ===== LAYOUT ===== */
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+.section{padding:60px 0}
+.section-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:32px}
+.section-title{font-family:var(--font-head);font-size:1.8rem;color:var(--dark)}
+.section-title span{color:var(--green)}
+.see-all{font-size:13px;color:var(--green);font-weight:500}
+.see-all:hover{text-decoration:underline}
+
+/* ===== BLOG CARDS ===== */
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:28px}
+.blog-card{background:var(--white);border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);transition:transform .2s,box-shadow .2s}
+.blog-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.blog-card-img{height:200px;background:linear-gradient(135deg,var(--green-pale),var(--amber-pale));position:relative;overflow:hidden}
+.blog-card-img img{width:100%;height:100%;object-fit:cover}
+.blog-card-img .card-cat{position:absolute;top:12px;left:12px;background:var(--green);color:#fff;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+.blog-card-img .card-cat.food{background:#c0392b}
+.blog-card-img .card-cat.travel{background:#1a5c3a}
+.blog-card-img .card-cat.culture{background:#7c3aed}
+.blog-card-img .card-cat.guide{background:#c4732a}
+.blog-card-body{padding:20px}
+.blog-card-meta{display:flex;align-items:center;gap:12px;font-size:12px;color:var(--muted);margin-bottom:10px}
+.blog-card-meta .dot{width:3px;height:3px;background:var(--muted);border-radius:50%}
+.blog-card h3{font-family:var(--font-head);font-size:1.15rem;line-height:1.4;margin-bottom:10px;color:var(--dark)}
+.blog-card h3 a:hover{color:var(--green)}
+.blog-card p{font-size:14px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.blog-card-footer{padding:14px 20px;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+.author-mini{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.author-mini .av{width:26px;height:26px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:600}
+.read-more{font-size:13px;color:var(--green);font-weight:500}
+.read-more:hover{text-decoration:underline}
+
+/* ===== FEATURED POST ===== */
+.featured-post{background:var(--white);border-radius:16px;overflow:hidden;border:1px solid var(--border);display:grid;grid-template-columns:1fr 1fr;margin-bottom:40px}
+.featured-img{background:linear-gradient(135deg,#1a5c3a,#2d7a50);min-height:360px;position:relative;overflow:hidden}
+.featured-img img{width:100%;height:100%;object-fit:cover}
+.featured-overlay{position:absolute;inset:0;background:linear-gradient(to right,rgba(0,0,0,0.3),transparent)}
+.featured-content{padding:40px}
+.featured-label{display:inline-block;background:var(--amber-pale);color:var(--amber);padding:4px 12px;border-radius:20px;font-size:12px;font-weight:600;margin-bottom:16px;text-transform:uppercase;letter-spacing:.5px}
+.featured-content h2{font-family:var(--font-head);font-size:1.8rem;line-height:1.3;margin-bottom:14px}
+.featured-content p{color:var(--muted);font-family:var(--font-serif);line-height:1.7;margin-bottom:24px}
+.featured-meta{display:flex;align-items:center;gap:16px;font-size:13px;color:var(--muted)}
+.tag-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tag{padding:4px 12px;border-radius:20px;font-size:12px;background:var(--green-pale);color:var(--green);font-weight:500}
+.tag.amber{background:var(--amber-pale);color:var(--amber)}
+
+/* ===== SIDEBAR ===== */
+.main-layout{display:grid;grid-template-columns:1fr 320px;gap:40px;align-items:start}
+.sidebar{display:flex;flex-direction:column;gap:28px}
+.sidebar-widget{background:var(--white);border-radius:var(--radius);border:1px solid var(--border);padding:24px}
+.widget-title{font-family:var(--font-head);font-size:1rem;margin-bottom:16px;color:var(--dark);padding-bottom:10px;border-bottom:1px solid var(--border)}
+.state-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.state-btn{padding:8px 12px;border-radius:8px;border:1px solid var(--border);background:var(--cream);font-size:12px;font-weight:500;color:var(--dark);text-align:center;transition:.2s}
+.state-btn:hover{border-color:var(--green);color:var(--green);background:var(--green-pale)}
+.recent-list{display:flex;flex-direction:column;gap:14px}
+.recent-item{display:flex;gap:12px}
+.recent-img{width:70px;height:55px;border-radius:8px;background:var(--green-pale);flex-shrink:0;overflow:hidden}
+.recent-img img{width:100%;height:100%;object-fit:cover}
+.recent-text h4{font-size:13px;font-weight:500;line-height:1.4;margin-bottom:4px}
+.recent-text span{font-size:11px;color:var(--muted)}
+.newsletter-form{display:flex;flex-direction:column;gap:10px}
+.newsletter-form input{padding:10px 14px;border:1px solid var(--border);border-radius:8px;font-family:var(--font-body);font-size:14px;outline:none}
+.newsletter-form input:focus{border-color:var(--green)}
+.newsletter-form button{background:var(--green);color:#fff;border:none;padding:10px;border-radius:8px;font-weight:500;font-size:14px;transition:.2s}
+.newsletter-form button:hover{background:var(--green-light)}
+
+/* ===== SINGLE POST VIEW ===== */
+.post-hero{background:linear-gradient(135deg,#0d3d27,#1a5c3a);padding:60px 24px 80px;text-align:center}
+.post-hero .post-cat{display:inline-block;padding:4px 14px;border-radius:20px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:16px;background:rgba(255,255,255,0.2);color:#fff}
+.post-hero h1{font-family:var(--font-head);font-size:clamp(1.8rem,4vw,2.8rem);color:#fff;max-width:700px;margin:0 auto 20px;line-height:1.25}
+.post-hero .post-meta{color:rgba(255,255,255,0.75);font-size:14px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.post-content-wrap{max-width:800px;margin:-40px auto 0;background:var(--white);border-radius:16px;border:1px solid var(--border);overflow:hidden;position:relative}
+.post-cover{height:400px;background:linear-gradient(135deg,var(--green-pale),var(--amber-pale));overflow:hidden}
+.post-cover img{width:100%;height:100%;object-fit:cover}
+.post-body{padding:48px}
+.post-body p{font-family:var(--font-serif);font-size:1.05rem;line-height:1.8;color:#2d2d2d;margin-bottom:1.5rem}
+.post-body h2{font-family:var(--font-head);font-size:1.5rem;margin:2rem 0 1rem;color:var(--dark)}
+.post-body h3{font-family:var(--font-head);font-size:1.25rem;margin:1.5rem 0 .75rem;color:var(--dark)}
+.post-body blockquote{border-left:3px solid var(--green);padding:12px 20px;margin:1.5rem 0;background:var(--green-pale);border-radius:0 8px 8px 0;font-style:italic;color:var(--green)}
+.post-body ul,.post-body ol{padding-left:1.5rem;margin-bottom:1.5rem}
+.post-body li{font-family:var(--font-serif);margin-bottom:.5rem}
+.post-tags{margin-top:32px;padding-top:24px;border-top:1px solid var(--border)}
+
+/* ===== ADMIN PANEL ===== */
+.admin-panel{position:fixed;inset:0;z-index:999;display:none}
+.admin-backdrop{position:absolute;inset:0;background:rgba(0,0,0,0.5)}
+.admin-drawer{position:absolute;top:0;right:0;bottom:0;width:min(700px,95vw);background:var(--white);box-shadow:-4px 0 24px rgba(0,0,0,0.15);overflow-y:auto;display:flex;flex-direction:column}
+.admin-header{padding:20px 24px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:var(--white);z-index:10}
+.admin-header h2{font-family:var(--font-head);font-size:1.25rem}
+.admin-close{background:none;border:none;font-size:22px;color:var(--muted);padding:4px}
+.admin-body{padding:24px;flex:1}
+.admin-tabs{display:flex;gap:4px;margin-bottom:24px;background:var(--cream);padding:4px;border-radius:10px}
+.admin-tab{flex:1;padding:8px;border-radius:8px;border:none;background:none;font-size:13px;font-weight:500;color:var(--muted);transition:.2s}
+.admin-tab.active{background:var(--white);color:var(--green);box-shadow:0 1px 4px rgba(0,0,0,0.1)}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;font-size:13px;font-weight:500;margin-bottom:6px;color:var(--dark)}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:10px 14px;border:1px solid var(--border);border-radius:8px;font-family:var(--font-body);font-size:14px;outline:none;transition:.2s}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(26,92,58,0.08)}
+.form-group textarea{min-height:120px;resize:vertical}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.img-upload{border:2px dashed var(--border);border-radius:10px;padding:32px;text-align:center;cursor:pointer;transition:.2s;background:var(--cream)}
+.img-upload:hover{border-color:var(--green);background:var(--green-pale)}
+.img-upload .upload-icon{font-size:32px;margin-bottom:8px;display:block}
+.img-upload p{font-size:13px;color:var(--muted)}
+.img-preview{width:100%;height:160px;object-fit:cover;border-radius:8px;margin-top:10px;display:none}
+.post-list-item{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--border);align-items:center}
+.post-list-thumb{width:80px;height:60px;border-radius:8px;background:var(--green-pale);flex-shrink:0;overflow:hidden}
+.post-list-thumb img{width:100%;height:100%;object-fit:cover}
+.post-list-info{flex:1}
+.post-list-info h4{font-size:14px;font-weight:500;margin-bottom:4px}
+.post-list-info p{font-size:12px;color:var(--muted)}
+.post-list-actions{display:flex;gap:6px}
+.btn-icon{width:32px;height:32px;border-radius:6px;border:1px solid var(--border);background:none;display:flex;align-items:center;justify-content:center;font-size:14px;transition:.2s}
+.btn-icon:hover{background:var(--cream)}
+.btn-icon.del:hover{background:#fee2e2;border-color:#fca5a5;color:var(--red)}
+.btn-icon.edit:hover{background:var(--green-pale);border-color:var(--green);color:var(--green)}
+.settings-section{margin-bottom:28px}
+.settings-section h3{font-size:14px;font-weight:600;color:var(--dark);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.color-swatches{display:flex;gap:8px;flex-wrap:wrap}
+.color-swatch{width:36px;height:36px;border-radius:50%;cursor:pointer;border:3px solid transparent;transition:.2s}
+.color-swatch.active,.color-swatch:hover{border-color:var(--dark);transform:scale(1.1)}
+.toggle-row{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border)}
+.toggle-row:last-child{border-bottom:none}
+.toggle-row label{font-size:14px;color:var(--dark)}
+.toggle{position:relative;width:40px;height:22px}
+.toggle input{opacity:0;width:0;height:0}
+.toggle-slider{position:absolute;inset:0;border-radius:11px;background:#d1d5db;transition:.3s;cursor:pointer}
+.toggle-slider:before{content:'';position:absolute;width:16px;height:16px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.3s}
+.toggle input:checked+.toggle-slider{background:var(--green)}
+.toggle input:checked+.toggle-slider:before{transform:translateX(18px)}
+
+/* ===== SEARCH ===== */
+.search-bar{display:flex;align-items:center;gap:8px;background:var(--cream);border:1px solid var(--border);border-radius:10px;padding:8px 14px;width:240px;transition:.2s}
+.search-bar:focus-within{border-color:var(--green);background:var(--white);width:300px}
+.search-bar input{border:none;background:none;outline:none;font-size:14px;flex:1;font-family:var(--font-body)}
+.search-bar span{color:var(--muted);font-size:16px}
+
+/* ===== FOOTER ===== */
+footer{background:#0d3d27;color:rgba(255,255,255,0.85);padding:60px 0 32px}
+.footer-grid{max-width:1200px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.footer-brand .logo-text{color:#fff}
+.footer-brand p{font-size:14px;opacity:.7;margin-top:12px;line-height:1.7}
+.footer-col h4{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:14px;opacity:.6}
+.footer-col a{display:block;font-size:14px;opacity:.75;margin-bottom:8px;transition:.2s}
+.footer-col a:hover{opacity:1;color:#ffd97d}
+.footer-bottom{max-width:1200px;margin:0 auto;padding:24px 24px 0;border-top:1px solid rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:space-between;font-size:13px;opacity:.6}
+.social-links{display:flex;gap:10px;margin-top:16px}
+.social-link{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;transition:.2s;font-size:14px}
+.social-link:hover{background:var(--green-light)}
+
+/* ===== TOAST ===== */
+.toast{position:fixed;bottom:24px;right:24px;background:var(--dark);color:#fff;padding:12px 20px;border-radius:10px;font-size:14px;z-index:9999;transform:translateY(80px);opacity:0;transition:.3s;max-width:300px}
+.toast.show{transform:translateY(0);opacity:1}
+.toast.success{background:var(--green)}
+.toast.error{background:var(--red)}
+
+/* ===== PAGE SECTIONS ===== */
+.page-section{display:none}
+.page-section.active{display:block}
+
+/* ===== MOBILE NAV ===== */
+.mobile-nav{display:none;position:fixed;inset:0;z-index:200;pointer-events:none}
+.mobile-nav.open{pointer-events:all}
+.mobile-nav-bg{position:absolute;inset:0;background:rgba(0,0,0,0.4);opacity:0;transition:.3s}
+.mobile-nav.open .mobile-nav-bg{opacity:1}
+.mobile-nav-panel{position:absolute;top:0;left:0;bottom:0;width:280px;background:var(--white);padding:24px;transform:translateX(-100%);transition:.3s;overflow-y:auto}
+.mobile-nav.open .mobile-nav-panel{transform:translateX(0)}
+.mobile-nav-panel nav{display:flex;flex-direction:column;gap:4px;margin-top:24px}
+.mobile-nav-panel nav a{padding:12px 16px;border-radius:8px;font-size:15px;font-weight:500}
+.mobile-nav-panel nav a:hover,.mobile-nav-panel nav a.active{background:var(--green-pale);color:var(--green)}
+
+/* ===== BACK TO TOP ===== */
+.back-top{position:fixed;bottom:24px;left:24px;width:44px;height:44px;background:var(--green);color:#fff;border:none;border-radius:50%;font-size:18px;display:none;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,0.2);transition:.2s;z-index:50}
+.back-top.show{display:flex}
+.back-top:hover{background:var(--green-light);transform:translateY(-2px)}
+
+/* ===== ABOUT PAGE ===== */
+.about-hero{background:linear-gradient(135deg,#0d3d27,#1a5c3a,#c4732a);padding:80px 24px;text-align:center}
+.about-hero h1{font-family:var(--font-head);font-size:3rem;color:#fff;margin-bottom:16px}
+.about-hero p{color:rgba(255,255,255,0.85);font-size:1.1rem;font-family:var(--font-serif);max-width:600px;margin:0 auto}
+.about-content{max-width:900px;margin:0 auto;padding:60px 24px}
+.about-content p{font-family:var(--font-serif);font-size:1.05rem;line-height:1.8;color:#2d2d2d;margin-bottom:1.5rem}
+.about-content h2{font-family:var(--font-head);font-size:1.8rem;margin:2rem 0 1rem;color:var(--dark)}
+.states-showcase{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin:40px 0}
+.state-card{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:20px;text-align:center;transition:.2s}
+.state-card:hover{border-color:var(--green);transform:translateY(-2px);box-shadow:var(--shadow)}
+.state-card .state-emoji{font-size:32px;margin-bottom:8px}
+.state-card h3{font-size:14px;font-weight:600;margin-bottom:4px}
+.state-card p{font-size:12px;color:var(--muted)}
+
+/* ===== CONTACT ===== */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;max-width:900px;margin:0 auto;padding:60px 24px}
+.contact-form input,.contact-form select,.contact-form textarea{width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:8px;font-family:var(--font-body);margin-bottom:14px;font-size:14px;outline:none}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:var(--green)}
+.contact-form textarea{min-height:140px;resize:vertical}
+.contact-info h3{font-family:var(--font-head);font-size:1.4rem;margin-bottom:20px}
+.contact-item{display:flex;gap:12px;margin-bottom:16px;align-items:flex-start}
+.contact-item .icon{width:36px;height:36px;background:var(--green-pale);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:16px}
+.contact-item div h4{font-size:13px;font-weight:500;color:var(--muted);margin-bottom:2px}
+.contact-item div p{font-size:14px;color:var(--dark)}
+
+/* ===== RICH TEXT TOOLBAR ===== */
+.rich-toolbar{display:flex;gap:4px;flex-wrap:wrap;padding:8px;background:var(--cream);border:1px solid var(--border);border-bottom:none;border-radius:8px 8px 0 0}
+.rich-toolbar button{padding:6px 10px;border:1px solid transparent;background:none;border-radius:6px;font-size:13px;font-weight:500;cursor:pointer;transition:.2s;color:var(--dark)}
+.rich-toolbar button:hover{background:var(--white);border-color:var(--border)}
+.rich-editor{min-height:200px;padding:14px;border:1px solid var(--border);border-radius:0 0 8px 8px;font-family:var(--font-serif);font-size:15px;line-height:1.7;outline:none}
+.rich-editor:focus{border-color:var(--green)}
+
+/* ===== BANNER / NOTICE ===== */
+.site-notice{background:var(--amber);color:#fff;text-align:center;padding:10px 16px;font-size:13px;font-weight:500;display:flex;align-items:center;justify-content:center;gap:8px}
+.notice-close{background:none;border:none;color:#fff;font-size:16px;margin-left:8px;cursor:pointer}
+
+/* ===== HIGHLIGHT SECTION ===== */
+.highlight-strip{background:var(--green);padding:48px 24px;text-align:center}
+.highlight-strip h2{font-family:var(--font-head);color:#fff;font-size:2rem;margin-bottom:12px}
+.highlight-strip p{color:rgba(255,255,255,0.85);font-family:var(--font-serif);margin-bottom:24px}
+
+/* ===== MEDIA RESPONSIVE ===== */
+@media(max-width:900px){
+  .featured-post{grid-template-columns:1fr}
+  .main-layout{grid-template-columns:1fr}
+  .sidebar{display:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  nav{display:none}
+  .hamburger{display:flex}
+  .search-bar{width:160px}
+  .search-bar:focus-within{width:200px}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .hero{padding:50px 16px}
+  .hero-stats{gap:24px}
+  .section{padding:40px 0}
+  .blog-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .admin-drawer{width:100vw}
+  .featured-content{padding:24px}
+}
+</style>
+</head>
+<body>
+
+<!-- NOTICE BAR -->
+<div class="site-notice" id="siteNotice">
+  🌿 Welcome to Northeastern Plateau! Explore the hidden gems of Northeast India.
+  <button class="notice-close" onclick="document.getElementById('siteNotice').style.display='none'">✕</button>
+</div>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo" onclick="navigateTo('home')" style="cursor:pointer">
+      <div class="logo-mark">N</div>
+      <div class="logo-text">Northeastern <span>Plateau</span></div>
+    </div>
+    <nav id="mainNav">
+      <a href="#" class="active" onclick="navigateTo('home');return false">Home</a>
+      <a href="#" onclick="navigateTo('blog');return false">Blog</a>
+      <a href="#" onclick="navigateTo('food');return false">Food</a>
+      <a href="#" onclick="navigateTo('travel');return false">Travel</a>
+      <a href="#" onclick="navigateTo('culture');return false">Culture</a>
+      <a href="#" onclick="navigateTo('guide');return false">Guide</a>
+      <a href="#" onclick="navigateTo('about');return false">About</a>
+      <a href="#" onclick="navigateTo('contact');return false">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-bar">
+        <span>🔍</span>
+        <input type="text" placeholder="Search posts…" id="searchInput" oninput="handleSearch(this.value)">
+      </div>
+      <button class="btn btn-primary btn-sm" onclick="openAdmin()">✏️ Admin</button>
+      <button class="hamburger" onclick="openMobileNav()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-bg" onclick="closeMobileNav()"></div>
+  <div class="mobile-nav-panel">
+    <div class="logo">
+      <div class="logo-mark">N</div>
+      <div class="logo-text">Northeastern <span>Plateau</span></div>
+    </div>
+    <nav>
+      <a href="#" onclick="navigateTo('home');closeMobileNav();return false">🏠 Home</a>
+      <a href="#" onclick="navigateTo('blog');closeMobileNav();return false">📝 Blog</a>
+      <a href="#" onclick="navigateTo('food');closeMobileNav();return false">🍲 Food</a>
+      <a href="#" onclick="navigateTo('travel');closeMobileNav();return false">✈️ Travel</a>
+      <a href="#" onclick="navigateTo('culture');closeMobileNav();return false">🎭 Culture</a>
+      <a href="#" onclick="navigateTo('guide');closeMobileNav();return false">🗺️ Guide</a>
+      <a href="#" onclick="navigateTo('about');closeMobileNav();return false">👤 About</a>
+      <a href="#" onclick="navigateTo('contact');closeMobileNav();return false">📬 Contact</a>
+      <a href="#" onclick="openAdmin();closeMobileNav();return false">⚙️ Admin Panel</a>
+    </nav>
+  </div>
+</div>
+
+<!-- ===== HOME PAGE ===== -->
+<div class="page-section active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-tag">🌿 Northeast India's Premier Blog</div>
+      <h1>Discover the <em>Soul</em> of Northeast India</h1>
+      <p>From steaming bowls of thukpa to misty bamboo trails — your ultimate guide to food, travel, culture and life in the Seven Sister States.</p>
+      <div class="hero-btns">
+        <button class="btn btn-primary" onclick="navigateTo('blog')" style="padding:12px 28px;font-size:15px">Explore Blogs</button>
+        <button class="btn btn-outline" onclick="navigateTo('guide')" style="padding:12px 28px;font-size:15px;background:rgba(255,255,255,0.1);color:#fff;border-color:rgba(255,255,255,0.4)">Travel Guide</button>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong id="statPosts">12</strong><span>Blog Posts</span></div>
+        <div class="hero-stat"><strong>8</strong><span>States Covered</span></div>
+        <div class="hero-stat"><strong>4</strong><span>Categories</span></div>
+        <div class="hero-stat"><strong>∞</strong><span>Stories</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES BAR -->
+  <div class="cat-bar">
+    <div class="cat-inner">
+      <button class="cat-btn active" onclick="filterCat('all',this)"><span class="cat-icon">📚</span>All Posts</button>
+      <button class="cat-btn" onclick="filterCat('food',this)"><span class="cat-icon">🍲</span>Food Blogs</button>
+      <button class="cat-btn" onclick="filterCat('travel',this)"><span class="cat-icon">🏔️</span>Travel Diaries</button>
+      <button class="cat-btn" onclick="filterCat('culture',this)"><span class="cat-icon">🎭</span>Culture & Festivals</button>
+      <button class="cat-btn" onclick="filterCat('guide',this)"><span class="cat-icon">🗺️</span>Tourism Guides</button>
+    </div>
+  </div>
+
+  <!-- FEATURED POST -->
+  <section class="section">
+    <div class="container">
+      <div class="featured-post" id="featuredPost">
+        <div class="featured-img">
+          <div style="width:100%;height:100%;background:linear-gradient(135deg,#1a5c3a 0%,#2d7a50 50%,#4ade80 100%);display:flex;align-items:center;justify-content:center;font-size:80px">🏔️</div>
+        </div>
+        <div class="featured-content">
+          <div class="featured-label">⭐ Featured Post</div>
+          <h2>7 Days in Meghalaya: The Abode of Clouds Will Leave You Speechless</h2>
+          <p>From the living root bridges of Cherrapunji to the crystal-clear waters of Dawki — Meghalaya is a dream you never want to wake up from. Here's everything you need to know before you go.</p>
+          <div class="featured-meta">
+            <span>📅 Jan 2025</span>
+            <span>•</span>
+            <span>⏱️ 8 min read</span>
+            <span>•</span>
+            <span>👁️ Travel</span>
+          </div>
+          <div class="tag-list">
+            <span class="tag">Meghalaya</span>
+            <span class="tag amber">Must Visit</span>
+            <span class="tag">Nature</span>
+            <span class="tag">Adventure</span>
+          </div>
+          <div style="margin-top:24px">
+            <button class="btn btn-primary" onclick="openPost(0)">Read Full Story →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOG GRID + SIDEBAR -->
+      <div class="main-layout">
+        <div>
+          <div class="section-header">
+            <h2 class="section-title">Latest <span>Stories</span></h2>
+            <a href="#" class="see-all" onclick="navigateTo('blog');return false">See all posts →</a>
+          </div>
+          <div class="blog-grid" id="homeBlogGrid"></div>
+        </div>
+        <div class="sidebar">
+          <div class="sidebar-widget">
+            <div class="widget-title">🗺️ Explore by State</div>
+            <div class="state-grid">
+              <button class="state-btn" onclick="filterState('Assam')">🦏 Assam</button>
+              <button class="state-btn" onclick="filterState('Meghalaya')">☁️ Meghalaya</button>
+              <button class="state-btn" onclick="filterState('Nagaland')">🏺 Nagaland</button>
+              <button class="state-btn" onclick="filterState('Manipur')">🌸 Manipur</button>
+              <button class="state-btn" onclick="filterState('Mizoram')">🌿 Mizoram</button>
+              <button class="state-btn" onclick="filterState('Tripura')">🛕 Tripura</button>
+              <button class="state-btn" onclick="filterState('Arunachal')">🏔️ Arunachal</button>
+              <button class="state-btn" onclick="filterState('Sikkim')">🌺 Sikkim</button>
+            </div>
+          </div>
+          <div class="sidebar-widget">
+            <div class="widget-title">🔥 Recent Posts</div>
+            <div class="recent-list" id="sidebarRecent"></div>
+          </div>
+          <div class="sidebar-widget">
+            <div class="widget-title">📬 Newsletter</div>
+            <p style="font-size:13px;color:var(--muted);margin-bottom:14px">Get the latest stories from Northeast India in your inbox every week.</p>
+            <div class="newsletter-form">
+              <input type="text" placeholder="Your name">
+              <input type="email" placeholder="Your email">
+              <button onclick="subscribeNewsletter()">Subscribe →</button>
+            </div>
+          </div>
+          <div class="sidebar-widget">
+            <div class="widget-title">🏷️ Popular Tags</div>
+            <div class="tag-list" style="margin-top:4px">
+              <span class="tag" style="cursor:pointer" onclick="filterCatByTag('Assam')">Assam</span>
+              <span class="tag amber" style="cursor:pointer">Street Food</span>
+              <span class="tag" style="cursor:pointer">Tribe Culture</span>
+              <span class="tag amber" style="cursor:pointer">Waterfalls</span>
+              <span class="tag" style="cursor:pointer">Bamboo</span>
+              <span class="tag amber" style="cursor:pointer">Tea Gardens</span>
+              <span class="tag" style="cursor:pointer">Hornbill Fest</span>
+              <span class="tag amber" style="cursor:pointer">Living Roots</span>
+              <span class="tag" style="cursor:pointer">Loktak Lake</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHT STRIP -->
+  <div class="highlight-strip">
+    <h2>Planning a Trip to Northeast India?</h2>
+    <p>Our comprehensive travel guides cover everything — permits, best seasons, hidden spots & local tips.</p>
+    <button class="btn" onclick="navigateTo('guide')" style="background:#fff;color:var(--green);padding:12px 28px;font-size:15px;border-radius:8px">View Travel Guides →</button>
+  </div>
+
+</div>
+
+<!-- ===== BLOG PAGE ===== -->
+<div class="page-section" id="page-blog">
+  <div style="background:var(--green);padding:48px 24px;text-align:center">
+    <h1 style="font-family:var(--font-head);color:#fff;font-size:2.4rem;margin-bottom:8px">All Blog Posts</h1>
+    <p style="color:rgba(255,255,255,0.8);font-family:var(--font-serif)">Stories, guides and travel diaries from across Northeast India</p>
+  </div>
+  <div class="cat-bar">
+    <div class="cat-inner">
+      <button class="cat-btn active" onclick="filterBlogPage('all',this)"><span class="cat-icon">📚</span>All</button>
+      <button class="cat-btn" onclick="filterBlogPage('food',this)"><span class="cat-icon">🍲</span>Food</button>
+      <button class="cat-btn" onclick="filterBlogPage('travel',this)"><span class="cat-icon">✈️</span>Travel</button>
+      <button class="cat-btn" onclick="filterBlogPage('culture',this)"><span class="cat-icon">🎭</span>Culture</button>
+      <button class="cat-btn" onclick="filterBlogPage('guide',this)"><span class="cat-icon">🗺️</span>Guide</button>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="blog-grid" id="allBlogGrid"></div>
+    </div>
+  </section>
+</div>
+
+<!-- CATEGORY PAGES (food/travel/culture/guide) -->
+<div class="page-section" id="page-food">
+  <div style="background:linear-gradient(135deg,#7f1d1d,#c0392b);padding:48px 24px;text-align:center">
+    <div style="font-size:48px;margin-bottom:12px">🍲</div>
+    <h1 style="font-family:var(--font-head);color:#fff;font-size:2.4rem;margin-bottom:8px">Food Blogs</h1>
+    <p style="color:rgba(255,255,255,0.8);font-family:var(--font-serif)">Exploring the rich and diverse cuisine of Northeast India</p>
+  </div>
+  <section class="section"><div class="container"><div class="blog-grid" id="foodGrid"></div></div></section>
+</div>
+
+<div class="page-section" id="page-travel">
+  <div style="background:linear-gradient(135deg,#0d3d27,#1a5c3a);padding:48px 24px;text-align:center">
+    <div style="font-size:48px;margin-bottom:12px">🏔️</div>
+    <h1 style="font-family:var(--font-head);color:#fff;font-size:2.4rem;margin-bottom:8px">Travel Diaries</h1>
+    <p style="color:rgba(255,255,255,0.8);font-family:var(--font-serif)">Adventures across the mountains, rivers and valleys of the Northeast</p>
+  </div>
+  <section class="section"><div class="container"><div class="blog-grid" id="travelGrid"></div></div></section>
+</div>
+
+<div class="page-section" id="page-culture">
+  <div style="background:linear-gradient(135deg,#3b0764,#7c3aed);padding:48px 24px;text-align:center">
+    <div style="font-size:48px;margin-bottom:12px">🎭</div>
+    <h1 style="font-family:var(--font-head);color:#fff;font-size:2.4rem;margin-bottom:8px">Culture & Festivals</h1>
+    <p style="color:rgba(255,255,255,0.8);font-family:var(--font-serif)">Celebrating the traditions and heritage of Northeast India's tribes</p>
+  </div>
+  <section class="section"><div class="container"><div class="blog-grid" id="cultureGrid"></div></div></section>
+</div>
+
+<div class="page-section" id="page-guide">
+  <div style="background:linear-gradient(135deg,#451a03,#c4732a);padding:48px 24px;text-align:center">
+    <div style="font-size:48px;margin-bottom:12px">🗺️</div>
+    <h1 style="font-family:var(--font-head);color:#fff;font-size:2.4rem;margin-bottom:8px">Tourism Guides</h1>
+    <p style="color:rgba(255,255,255,0.8);font-family:var(--font-serif)">Practical guides for travelers planning to visit Northeast India</p>
+  </div>
+  <section class="section"><div class="container"><div class="blog-grid" id="guideGrid"></div></div></section>
+</div>
+
+<!-- ===== SINGLE POST PAGE ===== -->
+<div class="page-section" id="page-post">
+  <div class="post-hero" id="postHeroSection">
+    <div class="post-cat" id="postCat">Travel</div>
+    <h1 id="postTitle">Post Title</h1>
+    <div class="post-meta">
+      <span id="postDate">📅 Jan 2025</span>
+      <span id="postRead">⏱️ 5 min read</span>
+      <span id="postAuthor">✍️ Admin</span>
+    </div>
+  </div>
+  <div class="container" style="padding-top:24px;padding-bottom:60px">
+    <div class="post-content-wrap">
+      <div class="post-cover" id="postCover">
+        <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:80px" id="postEmoji">🏔️</div>
+      </div>
+      <div class="post-body" id="postBody"></div>
+    </div>
+    <div style="text-align:center;margin-top:32px">
+      <button class="btn btn-outline" onclick="history.back()">← Back to Posts</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ABOUT PAGE ===== -->
+<div class="page-section" id="page-about">
+  <div class="about-hero">
+    <h1>About Northeastern Plateau</h1>
+    <p>A passion project born from love for the most unexplored, most beautiful corner of India.</p>
+  </div>
+  <div class="about-content">
+    <h2>Our Story</h2>
+    <p>Northeastern Plateau was born out of a simple observation — that Northeast India, despite being home to some of the world's most breathtaking landscapes, richest tribal cultures, and most unique cuisines, remains largely unexplored and misunderstood by the rest of the world.</p>
+    <p>This blog is a love letter to the eight states that make up this extraordinary region. Whether you're a foodie eager to discover the fermented flavors of Nagaland, a trekker eyeing Arunachal's high passes, or a culture enthusiast wanting to witness the living traditions of Manipur — this is your home.</p>
+    <h2>The Eight Sister States</h2>
+    <div class="states-showcase">
+      <div class="state-card"><div class="state-emoji">🦏</div><h3>Assam</h3><p>Tea gardens, Kaziranga & Bihu</p></div>
+      <div class="state-card"><div class="state-emoji">☁️</div><h3>Meghalaya</h3><p>Living roots & abode of clouds</p></div>
+      <div class="state-card"><div class="state-emoji">🏺</div><h3>Nagaland</h3><p>Hornbill Festival & warrior tribes</p></div>
+      <div class="state-card"><div class="state-emoji">🌸</div><h3>Manipur</h3><p>Loktak Lake & Manipuri dance</p></div>
+      <div class="state-card"><div class="state-emoji">🌿</div><h3>Mizoram</h3><p>Bamboo forests & music culture</p></div>
+      <div class="state-card"><div class="state-emoji">🛕</div><h3>Tripura</h3><p>Royal heritage & tribal art</p></div>
+      <div class="state-card"><div class="state-emoji">🏔️</div><h3>Arunachal</h3><p>Tawang & the land of dawn</p></div>
+      <div class="state-card"><div class="state-emoji">🌺</div><h3>Sikkim</h3><p>Himalayan kingdom & monasteries</p></div>
+    </div>
+    <h2>What We Cover</h2>
+    <p><strong>Food Blogs:</strong> Deep dives into Northeast Indian cuisine — from the smoky pork preparations of Nagaland to the bamboo shoot pickles of Mizoram, from Assamese fish curries to Sikkimese momo variations.</p>
+    <p><strong>Travel Diaries:</strong> Honest, personal accounts of journeys through Northeast India. The roads less traveled, the villages that don't appear on tourist maps, and the experiences that change how you see the world.</p>
+    <p><strong>Culture & Festivals:</strong> Understanding the tribal cultures, traditional practices, festival seasons, and the living heritage of over 200 distinct tribes.</p>
+    <p><strong>Tourism Guides:</strong> Practical information for travelers — permit requirements, best seasons to visit, budget planning, safety tips, and local contacts.</p>
+  </div>
+</div>
+
+<!-- ===== CONTACT PAGE ===== -->
+<div class="page-section" id="page-contact">
+  <div style="background:var(--green);padding:48px 24px;text-align:center">
+    <h1 style="font-family:var(--font-head);color:#fff;font-size:2.4rem;margin-bottom:8px">Get in Touch</h1>
+    <p style="color:rgba(255,255,255,0.8);font-family:var(--font-serif)">Collaboration, travel tips, or just saying hello — we'd love to hear from you</p>
+  </div>
+  <div class="contact-grid">
+    <div>
+      <div class="contact-info">
+        <h3>Let's Connect</h3>
+        <div class="contact-item">
+          <div class="icon">📧</div>
+          <div><h4>Email</h4><p>hello@northeasternplateau.com</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">📍</div>
+          <div><h4>Based in</h4><p>Guwahati, Assam, India</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">📸</div>
+          <div><h4>Instagram</h4><p>@northeastern_plateau</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">🎥</div>
+          <div><h4>YouTube</h4><p>Northeastern Plateau Channel</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">🤝</div>
+          <div><h4>Collaborations</h4><p>Open to travel & food brand collabs</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form">
+      <div class="form-group"><input type="text" placeholder="Your Name"></div>
+      <div class="form-group"><input type="email" placeholder="Your Email"></div>
+      <div class="form-group">
+        <select>
+          <option>Select a topic</option>
+          <option>Travel Tips / Query</option>
+          <option>Collaboration</option>
+          <option>Guest Post</option>
+          <option>General Feedback</option>
+          <option>Just Saying Hello!</option>
+        </select>
+      </div>
+      <div class="form-group"><textarea placeholder="Your message…"></textarea></div>
+      <button class="btn btn-primary" style="width:100%;padding:12px;font-size:15px" onclick="sendContact()">Send Message →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo"><div class="logo-mark">N</div><div class="logo-text">Northeastern <span>Plateau</span></div></div>
+      <p>Stories, flavors and adventures from India's most extraordinary region. The Northeast is not just a destination — it's a feeling.</p>
+      <div class="social-links">
+        <a class="social-link" title="Instagram">📸</a>
+        <a class="social-link" title="YouTube">🎥</a>
+        <a class="social-link" title="Facebook">👥</a>
+        <a class="social-link" title="Twitter">🐦</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <a href="#" onclick="navigateTo('food');return false">Food Blogs</a>
+      <a href="#" onclick="navigateTo('travel');return false">Travel Diaries</a>
+      <a href="#" onclick="navigateTo('culture');return false">Culture & Festivals</a>
+      <a href="#" onclick="navigateTo('guide');return false">Tourism Guides</a>
+    </div>
+    <div class="footer-col">
+      <h4>States</h4>
+      <a href="#" onclick="filterState('Assam');return false">Assam</a>
+      <a href="#" onclick="filterState('Meghalaya');return false">Meghalaya</a>
+      <a href="#" onclick="filterState('Nagaland');return false">Nagaland</a>
+      <a href="#" onclick="filterState('Arunachal');return false">Arunachal Pradesh</a>
+      <a href="#" onclick="filterState('Manipur');return false">Manipur</a>
+    </div>
+    <div class="footer-col">
+      <h4>Info</h4>
+      <a href="#" onclick="navigateTo('about');return false">About Us</a>
+      <a href="#" onclick="navigateTo('contact');return false">Contact</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Disclaimer</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Northeastern Plateau. Made with ❤️ from Assam.</span>
+    <span>All rights reserved.</span>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- ===== ADMIN PANEL ===== -->
+<div class="admin-panel" id="adminPanel">
+  <div class="admin-backdrop" onclick="closeAdmin()"></div>
+  <div class="admin-drawer">
+    <div class="admin-header">
+      <h2>⚙️ Admin Panel</h2>
+      <button class="admin-close" onclick="closeAdmin()">✕</button>
+    </div>
+    <div class="admin-body">
+      <div class="admin-tabs">
+        <button class="admin-tab active" onclick="switchAdminTab('write',this)">✏️ Write</button>
+        <button class="admin-tab" onclick="switchAdminTab('manage',this)">📋 Manage</button>
+        <button class="admin-tab" onclick="switchAdminTab('settings',this)">⚙️ Settings</button>
+      </div>
+
+      <!-- WRITE TAB -->
+      <div id="tab-write">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Post Title *</label>
+            <input type="text" id="postTitleInput" placeholder="Enter a captivating title…">
+          </div>
+          <div class="form-group">
+            <label>Category *</label>
+            <select id="postCatInput">
+              <option value="food">🍲 Food Blog</option>
+              <option value="travel">🏔️ Travel Diary</option>
+              <option value="culture">🎭 Culture</option>
+              <option value="guide">🗺️ Tourism Guide</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>State / Region</label>
+            <select id="postStateInput">
+              <option value="">All Northeast</option>
+              <option value="Assam">Assam</option>
+              <option value="Meghalaya">Meghalaya</option>
+              <option value="Nagaland">Nagaland</option>
+              <option value="Manipur">Manipur</option>
+              <option value="Mizoram">Mizoram</option>
+              <option value="Tripura">Tripura</option>
+              <option value="Arunachal">Arunachal Pradesh</option>
+              <option value="Sikkim">Sikkim</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Tags (comma separated)</label>
+            <input type="text" id="postTagsInput" placeholder="e.g. Bamboo, Street Food, Tribe">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Cover Image URL (optional)</label>
+          <input type="text" id="postImgInput" placeholder="https://... or leave blank for auto emoji">
+        </div>
+        <div class="form-group">
+          <label>Cover Emoji (if no image)</label>
+          <input type="text" id="postEmojiInput" placeholder="🏔️" maxlength="4" value="🏔️" style="font-size:20px;width:80px">
+        </div>
+        <div class="form-group">
+          <label>Excerpt (short summary)</label>
+          <textarea id="postExcerptInput" placeholder="Write a brief 2-3 sentence summary of the post…" style="min-height:70px"></textarea>
+        </div>
+        <div class="form-group">
+          <label>Full Post Content *</label>
+          <div class="rich-toolbar">
+            <button onclick="format('bold')"><b>B</b></button>
+            <button onclick="format('italic')"><i>I</i></button>
+            <button onclick="format('underline')"><u>U</u></button>
+            <button onclick="insertH2()">H2</button>
+            <button onclick="insertH3()">H3</button>
+            <button onclick="insertQuote()">❝</button>
+            <button onclick="insertList()">• List</button>
+            <button onclick="insertHr()">— HR</button>
+          </div>
+          <div class="rich-editor" id="richEditor" contenteditable="true" data-placeholder="Start writing your post here… Share your stories, experiences and tips!"></div>
+        </div>
+        <div style="display:flex;gap:10px;margin-top:8px">
+          <button class="btn btn-primary" onclick="publishPost()" style="flex:1;padding:12px">🚀 Publish Post</button>
+          <button class="btn btn-outline" onclick="clearPostForm()" style="padding:12px">Clear</button>
+        </div>
+        <div id="editingNotice" style="display:none;background:var(--amber-pale);border:1px solid var(--amber);border-radius:8px;padding:10px;margin-top:10px;font-size:13px;color:var(--amber)">
+          ✏️ Editing post — changes will update the existing post.
+          <button onclick="cancelEdit()" style="margin-left:8px;font-size:12px;color:var(--red);background:none;border:none;cursor:pointer">Cancel Edit</button>
+        </div>
+      </div>
+
+      <!-- MANAGE TAB -->
+      <div id="tab-manage" style="display:none">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px">
+          <p style="font-size:13px;color:var(--muted)">All your published posts</p>
+          <button class="btn btn-outline btn-sm" onclick="switchAdminTab('write',document.querySelector('.admin-tab'))">+ New Post</button>
+        </div>
+        <div id="adminPostList"></div>
+      </div>
+
+      <!-- SETTINGS TAB -->
+      <div id="tab-settings" style="display:none">
+        <div class="settings-section">
+          <h3>🎨 Site Theme Color</h3>
+          <div class="color-swatches" id="colorSwatches">
+            <div class="color-swatch active" style="background:#1a5c3a" data-color="#1a5c3a" data-light="#e8f5ef" onclick="applyColor(this)"></div>
+            <div class="color-swatch" style="background:#1e40af" data-color="#1e40af" data-light="#eff6ff" onclick="applyColor(this)"></div>
+            <div class="color-swatch" style="background:#7c2d12" data-color="#7c2d12" data-light="#fef3e8" onclick="applyColor(this)"></div>
+            <div class="color-swatch" style="background:#6b21a8" data-color="#6b21a8" data-light="#faf5ff" onclick="applyColor(this)"></div>
+            <div class="color-swatch" style="background:#164e63" data-color="#164e63" data-light="#ecfeff" onclick="applyColor(this)"></div>
+            <div class="color-swatch" style="background:#92400e" data-color="#92400e" data-light="#fffbeb" onclick="applyColor(this)"></div>
+          </div>
+        </div>
+        <div class="settings-section">
+          <h3>📝 Site Info</h3>
+          <div class="form-group"><label>Blog Title</label><input type="text" id="siteTitleInput" value="Northeastern Plateau" onchange="updateSiteTitle(this.value)"></div>
+          <div class="form-group"><label>Tagline</label><input type="text" id="siteTaglineInput" value="Food, Travel & Culture of Northeast India"></div>
+          <div class="form-group"><label>Author Name</label><input type="text" id="authorNameInput" value="Admin"></div>
+          <button class="btn btn-primary" onclick="saveSiteSettings()" style="width:100%;padding:10px">Save Settings</button>
+        </div>
+        <div class="settings-section">
+          <h3>🔔 Features</h3>
+          <div class="toggle-row">
+            <label>Show Newsletter Widget</label>
+            <label class="toggle"><input type="checkbox" checked onchange="toast('Newsletter widget '+( this.checked?'enabled':'disabled'))"><span class="toggle-slider"></span></label>
+          </div>
+          <div class="toggle-row">
+            <label>Show Related Posts</label>
+            <label class="toggle"><input type="checkbox" checked onchange="toast('Related posts '+( this.checked?'enabled':'disabled'))"><span class="toggle-slider"></span></label>
+          </div>
+          <div class="toggle-row">
+            <label>Featured Post Section</label>
+            <label class="toggle"><input type="checkbox" checked onchange="toast('Featured section '+( this.checked?'enabled':'disabled'))"><span class="toggle-slider"></span></label>
+          </div>
+          <div class="toggle-row">
+            <label>Top Notice Bar</label>
+            <label class="toggle"><input type="checkbox" checked id="noticeToggle" onchange="document.getElementById('siteNotice').style.display=this.checked?'flex':'none'"><span class="toggle-slider"></span></label>
+          </div>
+        </div>
+        <div class="settings-section">
+          <h3>📊 Quick Stats</h3>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+            <div style="background:var(--green-pale);border-radius:8px;padding:14px;text-align:center">
+              <div style="font-size:1.8rem;font-weight:700;color:var(--green)" id="statTotalPosts">12</div>
+              <div style="font-size:12px;color:var(--muted)">Total Posts</div>
+            </div>
+            <div style="background:var(--amber-pale);border-radius:8px;padding:14px;text-align:center">
+              <div style="font-size:1.8rem;font-weight:700;color:var(--amber)" id="statTotalCats">4</div>
+              <div style="font-size:12px;color:var(--muted)">Categories</div>
+            </div>
+          </div>
+        </div>
+        <div class="settings-section">
+          <h3>⚠️ Data</h3>
+          <p style="font-size:13px;color:var(--muted);margin-bottom:12px">Export or reset your blog data.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button class="btn btn-outline btn-sm" onclick="exportData()">📥 Export Posts JSON</button>
+            <button class="btn btn-danger btn-sm" onclick="confirmReset()">🗑️ Reset All Posts</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ===== DATA STORE =====
+const DEFAULT_POSTS = [
+  {id:1,title:"7 Days in Meghalaya: The Abode of Clouds Will Leave You Speechless",category:"travel",state:"Meghalaya",tags:["Meghalaya","Nature","Adventure","Must Visit"],excerpt:"From the living root bridges of Cherrapunji to the crystal-clear waters of Dawki — Meghalaya is a dream you never want to wake up from.",content:`<h2>Why Meghalaya?</h2><p>Meghalaya, meaning "Abode of Clouds," is one of the wettest places on Earth and one of the most beautiful. Nestled in the hills of northeastern India, it's a state that seems to have been designed by a poet — with waterfalls cascading from green cliffs, living root bridges that feel ancient and alive, and villages where time moves differently.</p><h2>Day 1-2: Shillong</h2><p>Start your journey in Shillong, the "Scotland of the East." The city buzzes with a unique energy — part colonial hill station, part modern indie music scene. Visit Ward's Lake in the morning, browse Police Bazar for local snacks, and don't miss Café Shillong for the evening.</p><blockquote>The best journeys are not those that take you the farthest, but those that bring you closest to yourself.</blockquote><h2>Day 3-4: Cherrapunji</h2><p>Drive to Cherrapunji (Sohra) — the land of rain. The living root bridges here are not just tourist attractions; they are engineering marvels created by the Khasi people over hundreds of years using the aerial roots of the Ficus elastica tree. The Double Decker Root Bridge requires a 3,500 step trek down — every step worth it.</p><h2>Day 5: Dawki</h2><p>If there's one place in Northeast India that makes you doubt the laws of physics, it's Dawki. The Umngot River is so transparent that boats appear to float in mid-air. Go early morning to avoid crowds and bring your camera — no filter needed.</p><h2>Practical Tips</h2><ul><li>Best time to visit: October to April (avoid monsoon for roads)</li><li>No inner line permit required for Meghalaya</li><li>Hire a local driver — roads can be tricky</li><li>Try Jadoh (rice-meat dish) at a local dhaba</li><li>Respect local Khasi customs in villages</li></ul>`,emoji:"☁️",date:"Jan 2025",readTime:"8 min",author:"Admin",published:true},
+  {id:2,title:"The Ultimate Guide to Assamese Cuisine: Beyond Masor Tenga",category:"food",state:"Assam",tags:["Assam","Food","Cuisine","Traditional"],excerpt:"Assamese food is subtle, earthy and deeply connected to the land. Here's your complete guide to what to eat and where.",content:`<h2>The Philosophy of Assamese Cooking</h2><p>Assamese cuisine is perhaps the most understated in Northeast India. Unlike the bold, smoky flavors of Naga food or the heat of Manipuri preparations, Assamese cooking is about subtlety — lightly spiced, often sour, always fresh. The philosophy is simple: let the ingredient speak.</p><h2>Must-Try Dishes</h2><h3>Masor Tenga (Sour Fish Curry)</h3><p>The crown jewel of Assamese cuisine. Made with fresh river fish (usually rohu or catla) in a light, sour gravy using tomatoes, elephant apple (ou tenga) or lemon. Served with steamed rice, it's the comfort food of Assam.</p><h3>Duck Meat with Ash Gourd (Hanhor Mangxo)</h3><p>Roasted duck cooked with lauki (bottle gourd) or ash gourd. This is a celebration dish — rich, slightly sweet and deeply aromatic from the mustard oil base.</p><h3>Pitika (Mashed Preparations)</h3><p>Everything gets mashed in Assam — potatoes, fish, eggplant, all with mustard oil, chopped onions and green chillies. Simple, rustic, irreplaceable.</p><blockquote>In Assam, a meal without rice is not a meal. It's just a snack.</blockquote><h2>The Tea Garden Experience</h2><p>No food journey in Assam is complete without visiting a tea garden. Head to Jorhat or Dibrugarh — the heart of Assam's tea country. Many gardens now offer guided tours where you can see the plucking process, visit the factory and have afternoon tea surrounded by emerald green bushes stretching to the horizon.</p><h2>Street Food to Try in Guwahati</h2><ul><li><strong>Jolphai Achar</strong> – Tangy hog plum pickle from street vendors</li><li><strong>Til Pitha</strong> – Rice crepes filled with sesame and jaggery</li><li><strong>Paro Mangxo</strong> – Pigeon meat curry at local dhabas</li><li><strong>Sunga Pitha</strong> – Rice cakes cooked in bamboo over fire</li></ul>`,emoji:"🍲",date:"Dec 2024",readTime:"6 min",author:"Admin",published:true},
+  {id:3,title:"Hornbill Festival 2024: Everything You Need to Know Before You Go",category:"culture",state:"Nagaland",tags:["Nagaland","Hornbill","Festival","Tribe"],excerpt:"The Hornbill Festival is the greatest cultural showcase in Northeast India. Here's your complete guide to experiencing it.",content:`<h2>What is the Hornbill Festival?</h2><p>Held every year from December 1st to 10th at Kisama Heritage Village, 12 km from Kohima, the Hornbill Festival is nicknamed the "Festival of Festivals." It brings together all 16 major Naga tribes under one roof — a living museum of indigenous culture that has no parallel in India.</p><h2>What to Expect</h2><p>The festival grounds are divided into traditional morung (dormitory) huts, each representing a different Naga tribe. Inside each morung, you'll find traditional warrior gear, weapons, musical instruments, and artisans at work. Tribal dances are performed throughout the day — warrior dances, folk dances, harvest dances — each telling a story centuries old.</p><h3>The Food Village</h3><p>Don't miss the food stalls. Nagaland's cuisine is unlike anything you've tasted — heavily influenced by smoking and fermentation. Try smoked pork with bamboo shoot, anishi (fermented taro leaves with pork fat), and the legendary Naga chilli — one of the hottest in the world.</p><blockquote>The Hornbill is not just a festival. It is Nagaland's gift to the world — an open door to its soul.</blockquote><h2>Practical Information</h2><ul><li>Dates: December 1-10 every year</li><li>Location: Kisama Heritage Village, 12 km from Kohima</li><li>Permit: Inner Line Permit required for non-NE Indians</li><li>Stay: Book accommodation in Kohima at least 2 months in advance</li><li>Budget: Entry ₹100/day (approx)</li><li>Dress: Warm clothes — December nights in Nagaland are cold</li></ul>`,emoji:"🏺",date:"Nov 2024",readTime:"7 min",author:"Admin",published:true},
+  {id:4,title:"Tawang: Where Monasteries Touch the Sky",category:"travel",state:"Arunachal",tags:["Arunachal","Tawang","Monastery","Himalayas"],excerpt:"At 3,048 metres, Tawang is one of India's highest inhabited towns. It's also one of its most spiritually powerful.",content:`<h2>The Road to Tawang</h2><p>Getting to Tawang is half the adventure. The road winds through Sela Pass at 4,170 metres — often the highest motorable road you'll ever cross. When the pass is snow-covered and the prayer flags are fluttering against a stark blue sky, you'll understand why people call this the journey of a lifetime.</p><h2>Tawang Monastery</h2><p>The Tawang Monastery is the largest in India and second largest in the world after Lhasa. Founded in 1681, it houses over 450 monks and a collection of 10,000+ Buddhist manuscripts. The four-storey main temple contains a golden Buddha statue over 8 metres tall. Attend the morning prayer session at 6 AM for an experience that will stay with you forever.</p><blockquote>In Tawang, silence is not empty — it is full of prayers from 400 years of devotion.</blockquote><h2>Sela Lake & Pass</h2><p>En route to Tawang, the Sela Lake sits at 4,175 metres surrounded by snow-capped peaks. On a clear day, it's a perfect mirror for the mountains. The pass itself is usually covered in snow from November to February, adding a surreal quality to the journey.</p><h2>Permits Required</h2><ul><li>Inner Line Permit (ILP) — mandatory for all non-Arunachal residents</li><li>Protected Area Permit (PAP) — required for foreigners</li><li>Apply online or at Itanagar/Guwahati</li><li>Best season: April to October (road may close in deep winter)</li></ul>`,emoji:"🏔️",date:"Oct 2024",readTime:"6 min",author:"Admin",published:true},
+  {id:5,title:"Loktak Lake: Floating Islands, Floating Lives",category:"travel",state:"Manipur",tags:["Manipur","Loktak","Lake","Nature","Wildlife"],excerpt:"The largest freshwater lake in Northeast India is home to floating phumdis, a rare deer and a way of life that's slowly disappearing.",content:`<h2>The Phumdis of Loktak</h2><p>Loktak Lake in Manipur is like no other lake in the world. Scattered across its surface are phumdis — floating heterogeneous masses of soil, vegetation and organic matter. Some are small enough to step on, others large enough to build homes on. The fishermen of Loktak have lived on these floating islands for generations, building thatched huts and bamboo fish traps on phumdis that drift gently with the wind.</p><h2>Keibul Lamjao National Park</h2><p>Within Loktak Lake lies Keibul Lamjao — the world's only floating national park, itself a phumi. It's the last natural habitat of the sangai, also called the dancing deer, Manipur's state animal. The sangai's unique gait — appearing to dance as it walks across the soft phumi surface — is one of nature's most beautiful sights.</p><blockquote>To float on Loktak at dawn is to understand that life itself is temporary, beautiful, and enough.</blockquote><h2>How to Visit</h2><ul><li>Nearest city: Imphal (48 km away)</li><li>Sunrise boat rides are the best experience</li><li>Hire a local fisherman to take you through the phumdis</li><li>Visit the Sendra Island resort for panoramic views</li><li>Best time: October to March</li></ul>`,emoji:"🌸",date:"Sep 2024",readTime:"5 min",author:"Admin",published:true},
+  {id:6,title:"Bamboo Shoot Cooking: A Complete Guide to Northeast India's Favorite Ingredient",category:"food",state:"Mizoram",tags:["Food","Bamboo","Mizoram","Traditional","Recipe"],excerpt:"Across Northeast India, bamboo shoot is not just an ingredient — it's a culinary tradition with hundreds of variations.",content:`<h2>Bamboo Shoot: The Heartbeat of Northeast Cuisine</h2><p>If there's one ingredient that defines cooking across Northeast India, it's the bamboo shoot. Fermented, fresh, smoked, boiled — the versatility of this ingredient is astonishing. From Naga smoked pork with fermented bamboo shoots to Manipuri iromba to Mizo zu (bamboo shoot curry), this humble ingredient carries the taste of the entire region.</p><h2>Types of Bamboo Shoots Used</h2><ul><li><strong>Fresh shoots</strong> — harvested in early monsoon, slightly bitter, best boiled before use</li><li><strong>Fermented shoots (mesu)</strong> — pungent, sour, used in Sikkim and Arunachal</li><li><strong>Smoked dried shoots</strong> — concentrated flavor, used in Nagaland and Manipur</li><li><strong>Watery bamboo (hirring)</strong> — common in Mizoram cooking</li></ul><h2>Basic Fermented Bamboo Shoot Recipe</h2><p>Peel young bamboo shoots, slice thin, salt lightly and pack tightly in a clay pot. Cover and leave for 5-7 days. The resulting fermented shoot is tangy, deeply savory and transforms any meat or vegetable curry.</p><blockquote>In Nagaland, no feast is complete without bamboo shoot. It is the flavor of community, of home.</blockquote><h2>Where to Buy</h2><p>Markets in Guwahati (Fancy Bazar), Imphal, Kohima, and Aizawl all have vendors selling bamboo shoots in every form. If you're visiting, buy fermented bamboo shoot to take home — it's shelf-stable and a wonderful way to recreate Northeast flavors.</p>`,emoji:"🌿",date:"Aug 2024",readTime:"5 min",author:"Admin",published:true}
+];
+
+let posts = JSON.parse(localStorage.getItem('np_posts') || 'null') || DEFAULT_POSTS;
+let editingId = null;
+let currentFilter = 'all';
+
+// ===== INIT =====
+document.addEventListener('DOMContentLoaded', () => {
+  renderAll();
+  setupRichEditor();
+  window.addEventListener('scroll', () => {
+    document.getElementById('backTop').classList.toggle('show', window.scrollY > 400);
+  });
+});
+
+function savePosts() {
+  localStorage.setItem('np_posts', JSON.stringify(posts));
+  updateStats();
+}
+
+function updateStats() {
+  const total = posts.filter(p => p.published).length;
+  document.getElementById('statPosts').textContent = total;
+  document.getElementById('statTotalPosts').textContent = total;
+}
+
+// ===== RENDER =====
+function renderAll() {
+  renderGrid('homeBlogGrid', posts.filter(p=>p.published), 6);
+  renderGrid('allBlogGrid', posts.filter(p=>p.published));
+  renderGrid('foodGrid', posts.filter(p=>p.published && p.category==='food'));
+  renderGrid('travelGrid', posts.filter(p=>p.published && p.category==='travel'));
+  renderGrid('cultureGrid', posts.filter(p=>p.published && p.category==='culture'));
+  renderGrid('guideGrid', posts.filter(p=>p.published && p.category==='guide'));
+  renderSidebar();
+  renderAdminList();
+  updateStats();
+}
+
+function renderGrid(containerId, items, limit) {
+  const el = document.getElementById(containerId);
+  if (!el) return;
+  const show = limit ? items.slice(0, limit) : items;
+  if (show.length === 0) {
+    el.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:60px;color:var(--muted)"><div style="font-size:48px;margin-bottom:12px">📝</div><p>No posts yet. Add your first post from the Admin panel!</p></div>';
+    return;
+  }
+  el.innerHTML = show.map((p, i) => cardHTML(p, i)).join('');
+}
+
+const catColors = {food:'food',travel:'travel',culture:'culture',guide:'guide'};
+const catEmojis = {food:'🍲',travel:'🏔️',culture:'🎭',guide:'🗺️'};
+const catLabels = {food:'Food Blog',travel:'Travel Diary',culture:'Culture',guide:'Tourism Guide'};
+
+function cardHTML(post, i) {
+  const idx = posts.indexOf(post);
+  const imgPart = post.img
+    ? `<img src="${post.img}" alt="${post.title}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">`
+    : '';
+  return `<div class="blog-card">
+    <div class="blog-card-img">
+      ${imgPart}
+      <div style="width:100%;height:100%;display:${post.img?'none':'flex'};align-items:center;justify-content:center;font-size:56px;background:${catBg(post.category)}">${post.emoji||catEmojis[post.category]||'📝'}</div>
+      <div class="card-cat ${catColors[post.category]||''}">${catEmojis[post.category]||''} ${catLabels[post.category]||post.category}</div>
+    </div>
+    <div class="blog-card-body">
+      <div class="blog-card-meta">
+        <span>📅 ${post.date||'2025'}</span>
+        <div class="dot"></div>
+        <span>⏱️ ${post.readTime||'5 min'}</span>
+        ${post.state ? `<div class="dot"></div><span>📍 ${post.state}</span>` : ''}
+      </div>
+      <h3><a href="#" onclick="openPost(${idx});return false">${post.title}</a></h3>
+      <p>${post.excerpt||''}</p>
+    </div>
+    <div class="blog-card-footer">
+      <div class="author-mini"><div class="av">${(post.author||'A')[0].toUpperCase()}</div>${post.author||'Admin'}</div>
+      <a href="#" class="read-more" onclick="openPost(${idx});return false">Read →</a>
+    </div>
+  </div>`;
+}
+
+function catBg(cat) {
+  const m={food:'linear-gradient(135deg,#fee2e2,#fecaca)',travel:'linear-gradient(135deg,#dcfce7,#bbf7d0)',culture:'linear-gradient(135deg,#ede9fe,#ddd6fe)',guide:'linear-gradient(135deg,#fef3c7,#fde68a)'};
+  return m[cat]||'linear-gradient(135deg,#f3f4f6,#e5e7eb)';
+}
+
+function renderSidebar() {
+  const recent = posts.filter(p=>p.published).slice(0,4);
+  document.getElementById('sidebarRecent').innerHTML = recent.map(p => `
+    <div class="recent-item">
+      <div class="recent-img">
+        <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:24px;background:${catBg(p.category)}">${p.emoji||catEmojis[p.category]||'📝'}</div>
+      </div>
+      <div class="recent-text">
+        <h4><a href="#" onclick="openPost(${posts.indexOf(p)});return false" style="color:var(--dark)">${p.title.substring(0,55)}${p.title.length>55?'…':''}</a></h4>
+        <span>📅 ${p.date||'2025'}</span>
+      </div>
+    </div>`).join('');
+}
+
+function renderAdminList() {
+  const el = document.getElementById('adminPostList');
+  if (!el) return;
+  if (posts.length === 0) {
+    el.innerHTML = '<p style="text-align:center;color:var(--muted);padding:40px 0">No posts yet. Start writing!</p>';
+    return;
+  }
+  el.innerHTML = posts.map((p,i) => `
+    <div class="post-list-item">
+      <div class="post-list-thumb">
+        <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:22px;background:${catBg(p.category)}">${p.emoji||catEmojis[p.category]||'📝'}</div>
+      </div>
+      <div class="post-list-info">
+        <h4>${p.title.substring(0,50)}${p.title.length>50?'…':''}</h4>
+        <p>${catLabels[p.category]||p.category} · ${p.state||'Northeast'} · ${p.date||'2025'}</p>
+      </div>
+      <div class="post-list-actions">
+        <button class="btn-icon edit" onclick="editPost(${i})" title="Edit">✏️</button>
+        <button class="btn-icon del" onclick="deletePost(${i})" title="Delete">🗑️</button>
+      </div>
+    </div>`).join('');
+}
+
+// ===== NAVIGATION =====
+function navigateTo(page) {
+  document.querySelectorAll('.page-section').forEach(s => s.classList.remove('active'));
+  const target = document.getElementById('page-' + page);
+  if (target) { target.classList.add('active'); window.scrollTo({top:0,behavior:'smooth'}); }
+  document.querySelectorAll('#mainNav a, .mobile-nav-panel nav a').forEach(a => a.classList.remove('active'));
+}
+
+function openPost(idx) {
+  const p = posts[idx];
+  if (!p) return;
+  document.getElementById('postCat').textContent = `${catEmojis[p.category]||''} ${catLabels[p.category]||p.category}`;
+  document.getElementById('postTitle').textContent = p.title;
+  document.getElementById('postDate').textContent = `📅 ${p.date||'2025'}`;
+  document.getElementById('postRead').textContent = `⏱️ ${p.readTime||'5 min'} read`;
+  document.getElementById('postAuthor').textContent = `✍️ ${p.author||'Admin'}`;
+  document.getElementById('postEmoji').textContent = p.emoji || catEmojis[p.category] || '📝';
+  document.getElementById('postEmoji').style.display = p.img ? 'none' : 'flex';
+  document.getElementById('postBody').innerHTML = p.content + `<div class="post-tags"><div class="tag-list">${(p.tags||[]).map(t=>`<span class="tag">${t}</span>`).join('')}</div></div>`;
+  navigateTo('post');
+}
+
+function filterCat(cat, btn) {
+  document.querySelectorAll('.cat-bar .cat-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const filtered = cat === 'all' ? posts.filter(p=>p.published) : posts.filter(p=>p.published && p.category===cat);
+  renderGrid('homeBlogGrid', filtered, 6);
+}
+
+function filterBlogPage(cat, btn) {
+  document.querySelectorAll('#page-blog .cat-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const filtered = cat === 'all' ? posts.filter(p=>p.published) : posts.filter(p=>p.published && p.category===cat);
+  renderGrid('allBlogGrid', filtered);
+}
+
+function filterState(state) {
+  navigateTo('blog');
+  const filtered = posts.filter(p=>p.published && p.state===state);
+  renderGrid('allBlogGrid', filtered);
+  toast(`Showing posts from ${state}`,'success');
+}
+
+function filterCatByTag(tag) {
+  navigateTo('blog');
+  const filtered = posts.filter(p=>p.published && (p.tags||[]).some(t=>t.toLowerCase().includes(tag.toLowerCase())));
+  renderGrid('allBlogGrid', filtered);
+}
+
+function handleSearch(val) {
+  if (!val.trim()) { renderGrid('allBlogGrid', posts.filter(p=>p.published)); return; }
+  const q = val.toLowerCase();
+  const filtered = posts.filter(p => p.published && (p.title.toLowerCase().includes(q) || (p.excerpt||'').toLowerCase().includes(q) || (p.state||'').toLowerCase().includes(q) || (p.tags||[]).some(t=>t.toLowerCase().includes(q))));
+  navigateTo('blog');
+  renderGrid('allBlogGrid', filtered);
+}
+
+// ===== ADMIN =====
+function openAdmin() { document.getElementById('adminPanel').style.display = 'block'; document.body.style.overflow='hidden'; renderAdminList(); }
+function closeAdmin() { document.getElementById('adminPanel').style.display = 'none'; document.body.style.overflow=''; }
+
+function switchAdminTab(tab, btn) {
+  document.querySelectorAll('.admin-tab').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  else document.querySelectorAll('.admin-tab')[['write','manage','settings'].indexOf(tab)].classList.add('active');
+  document.getElementById('tab-write').style.display = tab==='write' ? 'block' : 'none';
+  document.getElementById('tab-manage').style.display = tab==='manage' ? 'block' : 'none';
+  document.getElementById('tab-settings').style.display = tab==='settings' ? 'block' : 'none';
+  if (tab==='manage') renderAdminList();
+}
+
+async function publishPost() {
+  const title = document.getElementById('postTitleInput').value.trim();
+  const content = document.getElementById('richEditor').innerHTML.trim();
+  const cat = document.getElementById('postCatInput').value;
+  if (!title) { toast('Please enter a post title','error'); return; }
+  if (!content || content === '<br>') { toast('Please write some content','error'); return; }
+
+  const now = new Date();
+  const monthNames = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const wordCount = content.replace(/<[^>]+>/g,'').split(/\s+/).length;
+  const readTime = Math.max(1, Math.ceil(wordCount / 200)) + ' min';
+
+  const post = {
+    id: editingId || Date.now(),
+    title,
+    category: cat,
+    state: document.getElementById('postStateInput').value,
+    tags: document.getElementById('postTagsInput').value.split(',').map(t=>t.trim()).filter(Boolean),
+    excerpt: document.getElementById('postExcerptInput').value.trim(),
+    img: document.getElementById('postImgInput').value.trim(),
+    emoji: document.getElementById('postEmojiInput').value.trim() || catEmojis[cat] || '📝',
+    content,
+    date: monthNames[now.getMonth()] + ' ' + now.getFullYear(),
+    readTime,
+    author: document.getElementById('authorNameInput')?.value || 'Admin',
+    published: true
+  };
+
+  if (editingId) {
+    const idx = posts.findIndex(p=>p.id===editingId);
+    if (idx>-1) posts[idx] = post;
+    toast('Post updated successfully!','success');
+    editingId = null;
+    document.getElementById('editingNotice').style.display='none';
+  } else {
+    posts.unshift(post);
+    toast('Post published!','success');
+  }
+await savePostToFirebase(post);
+  savePosts();
+  renderAll();
+  clearPostForm();
+  switchAdminTab('manage', null);
+}
+
+function clearPostForm() {
+  document.getElementById('postTitleInput').value='';
+  document.getElementById('richEditor').innerHTML='';
+  document.getElementById('postExcerptInput').value='';
+  document.getElementById('postImgInput').value='';
+  document.getElementById('postEmojiInput').value='🏔️';
+  document.getElementById('postTagsInput').value='';
+}
+
+function editPost(idx) {
+  const p = posts[idx];
+  editingId = p.id;
+  document.getElementById('postTitleInput').value = p.title;
+  document.getElementById('postCatInput').value = p.category;
+  document.getElementById('postStateInput').value = p.state||'';
+  document.getElementById('postTagsInput').value = (p.tags||[]).join(', ');
+  document.getElementById('postExcerptInput').value = p.excerpt||'';
+  document.getElementById('postImgInput').value = p.img||'';
+  document.getElementById('postEmojiInput').value = p.emoji||'🏔️';
+  document.getElementById('richEditor').innerHTML = p.content;
+  document.getElementById('editingNotice').style.display='block';
+  switchAdminTab('write', document.querySelectorAll('.admin-tab')[0]);
+  toast('Editing: '+p.title.substring(0,30)+'…');
+}
+
+function cancelEdit() {
+  editingId = null;
+  document.getElementById('editingNotice').style.display='none';
+  clearPostForm();
+}
+
+function deletePost(idx) {
+  if (!confirm('Delete "' + posts[idx].title.substring(0,50) + '"? This cannot be undone.')) return;
+  posts.splice(idx, 1);
+  savePosts();
+  renderAll();
+  toast('Post deleted','error');
+}
+
+// ===== SETTINGS =====
+function applyColor(el) {
+  const color = el.dataset.color;
+  const light = el.dataset.light;
+  document.documentElement.style.setProperty('--green', color);
+  document.documentElement.style.setProperty('--green-light', color+'cc');
+  document.documentElement.style.setProperty('--green-pale', light);
+  document.querySelectorAll('.color-swatch').forEach(s=>s.classList.remove('active'));
+  el.classList.add('active');
+  toast('Theme color applied!','success');
+}
+
+function updateSiteTitle(val) {
+  document.querySelector('.logo-text').innerHTML = val.split(' ').map((w,i)=>i===val.split(' ').length-1?`<span>${w}</span>`:w).join(' ');
+  document.title = val + ' – Food, Travel & Culture of Northeast India';
+}
+
+function saveSiteSettings() {
+  const title = document.getElementById('siteTitleInput').value;
+  updateSiteTitle(title);
+  toast('Settings saved!','success');
+}
+
+function exportData() {
+  const blob = new Blob([JSON.stringify(posts,null,2)],{type:'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'northeastern-plateau-posts.json';
+  a.click();
+  toast('Posts exported!','success');
+}
+
+function confirmReset() {
+  if (confirm('Reset ALL posts? This will remove everything including default posts.')) {
+    posts = [];
+    savePosts();
+    renderAll();
+    toast('All posts cleared','error');
+  }
+}
+
+// ===== RICH EDITOR =====
+function setupRichEditor() {
+  const ed = document.getElementById('richEditor');
+  ed.addEventListener('input', () => {
+    ed.dataset.empty = ed.innerHTML === '' || ed.innerHTML === '<br>' ? 'true' : 'false';
+  });
+}
+
+function format(cmd) { document.execCommand(cmd, false, null); document.getElementById('richEditor').focus(); }
+function insertH2() { document.execCommand('insertHTML',false,'<h2>Heading</h2><p></p>'); }
+function insertH3() { document.execCommand('insertHTML',false,'<h3>Sub Heading</h3><p></p>'); }
+function insertQuote() { document.execCommand('insertHTML',false,'<blockquote>Your quote here</blockquote><p></p>'); }
+function insertList() { document.execCommand('insertHTML',false,'<ul><li>Item 1</li><li>Item 2</li><li>Item 3</li></ul><p></p>'); }
+function insertHr() { document.execCommand('insertHTML',false,'<hr style="border:none;border-top:1px solid var(--border);margin:1.5rem 0"><p></p>'); }
+
+// ===== MISC =====
+function subscribeNewsletter() {
+  toast('Thanks for subscribing! 🌿','success');
+}
+function sendContact() {
+  toast('Message sent! We\'ll get back to you soon 📬','success');
+}
+function openMobileNav() { document.getElementById('mobileNav').classList.add('open'); }
+function closeMobileNav() { document.getElementById('mobileNav').classList.remove('open'); }
+
+function toast(msg, type='') {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.className = 'toast show ' + type;
+  setTimeout(() => { t.className = 'toast'; }, 3000);
+}
+
+// ===== PLACEHOLDER STYLE =====
+const style = document.createElement('style');
+style.textContent = `.rich-editor:empty:before{content:attr(data-placeholder);color:var(--muted);pointer-events:none}`;
+document.head.appendChild(style);
+</script>
+<script type="module">
+// 🔹 Firebase imports
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-app.js";
+import { getFirestore, collection, addDoc, getDocs } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-firestore.js";
+
+// 🔹 Your Firebase config
+const firebaseConfig = {
+  apiKey: "AIzaSyBAIIu3-QH0UmcdkjAKW6-XzFXh4_Ezbac",
+  authDomain: "northeast-7d370.firebaseapp.com",
+  projectId: "northeast-7d370",
+  storageBucket: "northeast-7d370.firebasestorage.app",
+  messagingSenderId: "442521781673",
+  appId: "1:442521781673:web:94b67c119d0f871f1cb0b8",
+  measurementId: "G-PEYT0RXR3J"
+};
+
+// 🔹 Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+// 🔹 SAVE POST FUNCTION
+window.savePostToFirebase = async function(post) {
+  try {
+    await addDoc(collection(db, "posts"), post);
+    alert("✅ Post saved successfully!");
+  } catch (error) {
+    console.error(error);
+    alert("❌ Error saving post");
+  }
+};
+
+// 🔹 LOAD POSTS (for later)
+window.loadPostsFromFirebase = async function() {
+  const querySnapshot = await getDocs(collection(db, "posts"));
+  querySnapshot.forEach(doc => {
+    console.log(doc.data());
+  });
+};
+</script>
+</body>
+</html>
